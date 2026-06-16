@@ -1,0 +1,37 @@
+# Virtual Environment
+
+venv/
+env/
+
+# Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# IDE
+
+.vscode/
+.idea/
+
+# Operating System files
+
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets
+
+.streamlit/secrets.toml
+
+# Logs
+
+*.log
+
+# Temporary files
+
+*.tmp
